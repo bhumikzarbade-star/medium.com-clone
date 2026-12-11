@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your library — Medium</title>
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/part2-profile.css" />
+</head>
+<body>
+  <!-- Part 2: Library, Saved Lists, Highlights & Writer Suggestions -->
+  <div id="app-header"></div>
+
+  <div class="app-shell">
+    <div id="app-sidebar"></div>
+
+    <main class="main-workspace">
+      <section class="profile-container" id="library-page-root">
+        <div class="library-header-row">
+          <h1 class="page-title-xl">Your library</h1>
+          <button type="button" class="pill-btn green" id="new-list-btn">New list</button>
+        </div>
+
+        <div class="tabs-bar" role="tablist">
+          <button type="button" class="tab-btn active" data-library-tab="lists">Your lists</button>
+          <button type="button" class="tab-btn" data-library-tab="saved">Saved stories</button>
+          <button type="button" class="tab-btn" data-library-tab="highlights">Highlights</button>
+          <button type="button" class="tab-btn" data-library-tab="history">Reading history</button>
+          <button type="button" class="tab-btn" data-library-tab="suggestions">Suggestions</button>
+        </div>
+
+        <div id="library-tab-content"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/part2-profile.js"></script>
+</body>
+</html>

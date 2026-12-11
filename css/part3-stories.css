@@ -1,0 +1,283 @@
+/* ==========================================================================
+   PART 3: Stories Dashboard & Medium Story Editor Styles
+   ========================================================================== */
+
+.stories-container {
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px 24px 72px;
+}
+
+.tk-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 32px;
+  padding-right: 16px;
+}
+
+.tk-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.tk-banner-img {
+  width: 196px;
+  height: 54px;
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+}
+
+.tk-banner-text {
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.tk-banner-text a,
+.tk-banner-text button {
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.stories-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.stories-callout-card {
+  display: flex;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 28px;
+  position: relative;
+}
+
+.stories-callout-art {
+  width: 310px;
+  flex-shrink: 0;
+  background: linear-gradient(135deg, #c2d6ab 0%, #98b878 100%);
+  padding: 28px 0 0 24px;
+  display: flex;
+  align-items: stretch;
+}
+
+.stories-callout-sheet {
+  flex: 1;
+  background-color: #ffffff;
+  color: #757575;
+  border-top-left-radius: 6px;
+  padding: 40px 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-serif);
+  font-size: 22px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+}
+
+.stories-callout-body {
+  flex: 1;
+  padding: 28px 32px;
+}
+
+.stories-callout-body h3 {
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 14px;
+}
+
+.stories-callout-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14.5px;
+  color: var(--text-secondary);
+}
+
+.stories-callout-links a:hover {
+  color: var(--text-primary);
+  text-decoration: underline;
+}
+
+.story-row-card {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.story-row-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 6px;
+  display: block;
+}
+
+.story-row-title:hover {
+  text-decoration: underline;
+}
+
+.story-row-subtitle {
+  font-size: 14.5px;
+  color: var(--text-secondary);
+  margin: 0 0 10px;
+}
+
+.story-row-meta {
+  font-size: 13px;
+  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.story-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Distraction-Free Story Editor (write.html)
+   ========================================================================== */
+
+.editor-topbar {
+  height: var(--header-height);
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.editor-canvas {
+  max-width: 740px;
+  margin: 28px auto 80px;
+  padding: 0 24px;
+}
+
+.editor-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.editor-tool-btn {
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.editor-tool-btn:hover {
+  background-color: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.editor-title-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-family: var(--font-serif);
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.18;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+.editor-subtitle-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 20px;
+  line-height: 1.45;
+  margin-bottom: 24px;
+  color: var(--text-secondary);
+}
+
+.editor-body-textarea {
+  width: 100%;
+  min-height: 360px;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-family: var(--font-serif);
+  font-size: 20px;
+  line-height: 1.72;
+  resize: vertical;
+  color: var(--text-primary);
+}
+
+.editor-meta-panel {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-subtle);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.editor-meta-field label {
+  display: block;
+  font-size: 12.5px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.editor-meta-field input,
+.editor-meta-field select {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-input);
+  font-size: 14px;
+}
+
+@media (max-width: 720px) {
+  .stories-callout-card {
+    flex-direction: column;
+  }
+  .stories-callout-art {
+    width: 100%;
+    height: 130px;
+  }
+  .tk-banner-img {
+    width: 96px;
+  }
+  .editor-meta-panel {
+    grid-template-columns: 1fr;
+  }
+  .editor-title-input {
+    font-size: 30px;
+  }
+}

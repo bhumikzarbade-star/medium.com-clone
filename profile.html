@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhruvzarbade — Medium</title>
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/part2-profile.css" />
+</head>
+<body>
+  <!-- Part 2: User Profile & Reading Lists -->
+  <div id="app-header"></div>
+
+  <div class="app-shell">
+    <div id="app-sidebar"></div>
+
+    <main class="main-workspace">
+      <div id="promo-banner-slot"></div>
+
+      <section class="profile-container" id="profile-page-root">
+        <div class="profile-header-row">
+          <div class="profile-identity">
+            <div class="profile-avatar-lg" id="profile-avatar">D</div>
+            <div>
+              <h1 class="profile-name-title" id="profile-display-name">Dhruvzarbade</h1>
+              <div class="profile-submeta" id="profile-stats-summary">42 Followers · 6 Following</div>
+            </div>
+          </div>
+
+          <button type="button" class="icon-btn" id="profile-more-btn" aria-label="Profile options">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg>
+          </button>
+        </div>
+
+        <div class="profile-tabs-wrapper">
+          <div class="tabs-bar" role="tablist">
+            <button type="button" class="tab-btn active" data-profile-tab="home">Home</button>
+            <button type="button" class="tab-btn" data-profile-tab="reposts">Reposts</button>
+            <button type="button" class="tab-btn" data-profile-tab="activity">Activity</button>
+            <button type="button" class="tab-btn" data-profile-tab="about">About</button>
+          </div>
+
+          <div class="about-callout-tooltip" id="about-callout-tooltip">
+            <div>You can style text and images on your about page</div>
+            <button type="button" id="dismiss-about-tooltip">Okay, got it</button>
+          </div>
+        </div>
+
+        <div id="profile-tab-content"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/part2-profile.js"></script>
+</body>
+</html>

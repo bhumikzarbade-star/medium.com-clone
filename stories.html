@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your stories — Medium</title>
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/part3-stories.css" />
+</head>
+<body>
+  <!-- Part 3: Stories Dashboard -->
+  <div id="app-header"></div>
+
+  <div class="app-shell">
+    <div id="app-sidebar"></div>
+
+    <main class="main-workspace">
+      <section class="stories-container" id="stories-page-root">
+        <div id="tk-banner-slot"></div>
+
+        <div class="stories-header-row">
+          <h1 class="page-title-xl" style="font-size:40px;margin:0;letter-spacing:-0.025em;">Stories</h1>
+          <div style="display:flex;gap:10px;">
+            <button type="button" class="pill-btn" id="import-story-btn">Import a story</button>
+            <a href="write.html" class="pill-btn green">Write a story</a>
+          </div>
+        </div>
+
+        <div class="tabs-bar" role="tablist">
+          <button type="button" class="tab-btn active" data-stories-tab="drafts">Drafts</button>
+          <button type="button" class="tab-btn" data-stories-tab="scheduled">Scheduled</button>
+          <button type="button" class="tab-btn" data-stories-tab="published">Published</button>
+          <button type="button" class="tab-btn" data-stories-tab="unlisted">Unlisted</button>
+          <button type="button" class="tab-btn" data-stories-tab="submissions">Submissions</button>
+        </div>
+
+        <div id="stories-callout-slot"></div>
+        <div id="stories-list-slot"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/part3-stories.js"></script>
+</body>
+</html>

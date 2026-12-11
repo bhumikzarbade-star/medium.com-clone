@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medium — Where good ideas find you.</title>
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/part1-home.css" />
+</head>
+<body>
+  <!-- Part 1: Home Feed & Discovery Shell -->
+  <div id="app-header"></div>
+
+  <div class="app-shell">
+    <div id="app-sidebar"></div>
+
+    <main class="main-workspace">
+      <div id="promo-banner-slot"></div>
+
+      <div class="home-layout">
+        <!-- Center Feed Column -->
+        <section class="home-feed-col" aria-label="Story feed">
+          <div class="tabs-bar" role="tablist">
+            <button type="button" class="tab-btn active" data-feed-tab="foryou" role="tab" aria-selected="true">For you</button>
+            <button type="button" class="tab-btn" data-feed-tab="featured" role="tab" aria-selected="false">Featured</button>
+          </div>
+
+          <div class="topic-filter-strip" id="topic-filter-strip"></div>
+
+          <div id="feed-status-bar" style="display:none;margin-bottom:14px;font-size:13.5px;color:var(--text-secondary);"></div>
+
+          <div id="feed-list"></div>
+        </section>
+
+        <!-- Right Rail -->
+        <aside class="home-right-rail" aria-label="Recommendations and Staff Picks">
+          <div id="write-promo-slot"></div>
+
+          <div class="rail-section">
+            <h2 class="rail-heading">Staff Picks</h2>
+            <div id="staff-picks-list"></div>
+            <a href="index.html?featured=1" class="rail-see-more">See the full list</a>
+          </div>
+
+          <div class="rail-section">
+            <h2 class="rail-heading">Recommended topics</h2>
+            <div class="recommended-topics-grid" id="rail-topics-list"></div>
+            <a href="library.html?tab=suggestions" class="rail-see-more" style="margin-top:14px;">See more topics</a>
+          </div>
+
+          <div class="rail-section">
+            <h2 class="rail-heading">Who to follow</h2>
+            <div id="who-to-follow-list"></div>
+            <a href="library.html?tab=suggestions" class="rail-see-more">See more suggestions</a>
+          </div>
+
+          <div class="rail-footer-links">
+            <a href="#help">Help</a>
+            <a href="#status">Status</a>
+            <a href="profile.html?tab=about">About</a>
+            <a href="#careers">Careers</a>
+            <a href="#press">Press</a>
+            <a href="#blog">Blog</a>
+            <a href="#privacy">Privacy</a>
+            <a href="#rules">Rules</a>
+            <a href="#terms">Terms</a>
+            <a href="#text-to-speech">Text to speech</a>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/part1-home.js"></script>
+</body>
+</html>

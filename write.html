@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New story — Medium</title>
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/part3-stories.css" />
+</head>
+<body>
+  <!-- Part 3: Medium Distraction-Free Story Editor -->
+  <header class="editor-topbar" id="editor-page-root">
+    <div style="display:flex;align-items:center;gap:14px;">
+      <a href="index.html" class="brand-logo" aria-label="Medium Home">Medium</a>
+      <span id="editor-status-label" style="font-size:13.5px;color:var(--text-muted);">Draft in Dhruvzarbade</span>
+      <span id="editor-word-count" style="font-size:12.5px;color:var(--text-muted);">0 words</span>
+    </div>
+
+    <div style="display:flex;align-items:center;gap:10px;">
+      <button type="button" class="pill-btn" id="save-draft-btn" style="height:32px;font-size:13px;">Save draft</button>
+      <button type="button" class="pill-btn" id="schedule-story-btn" style="height:32px;font-size:13px;">Schedule</button>
+      <button type="button" class="pill-btn green" id="publish-story-btn" style="height:32px;font-size:13px;">Publish</button>
+      <a href="stories.html" class="pill-btn" style="height:32px;font-size:13px;">Stories</a>
+      <button type="button" class="icon-btn" id="editor-theme-btn" title="Switch Dark / Light theme" aria-label="Toggle theme"></button>
+      <a href="profile.html" class="avatar-btn" id="editor-avatar-btn" aria-label="Profile">D</a>
+    </div>
+  </header>
+
+  <main class="editor-canvas">
+    <div class="editor-toolbar" role="toolbar" aria-label="Text formatting tools">
+      <button type="button" class="editor-tool-btn" data-insert="**bold text**">B</button>
+      <button type="button" class="editor-tool-btn" data-insert="_italic text_"><em>I</em></button>
+      <button type="button" class="editor-tool-btn" data-insert="\n## Section Heading\n">H2</button>
+      <button type="button" class="editor-tool-btn" data-insert="\n> Highlighted quote goes here\n">Quote</button>
+      <button type="button" class="editor-tool-btn" data-insert="\n`code snippet`\n">Code</button>
+      <button type="button" class="editor-tool-btn" data-insert=" [TK: verify detail] ">+ TK</button>
+    </div>
+
+    <input type="text" class="editor-title-input" id="story-title-input" placeholder="Title" />
+    <input type="text" class="editor-subtitle-input" id="story-subtitle-input" placeholder="Tell your story subtitle (optional)..." />
+    <textarea class="editor-body-textarea" id="story-body-input" placeholder="Tell your story..."></textarea>
+
+    <div class="editor-meta-panel">
+      <div class="editor-meta-field">
+        <label for="story-tags-input">Topics (comma separated, up to 5)</label>
+        <input type="text" id="story-tags-input" value="Technology, Writing" placeholder="e.g. AI, Programming, Design" />
+      </div>
+      <div class="editor-meta-field">
+        <label for="story-visibility-select">Visibility &amp; Cover Image</label>
+        <div style="display:flex;gap:8px;">
+          <select id="story-visibility-select">
+            <option value="public">Public (Shows in Home Feed)</option>
+            <option value="unlisted">Unlisted (Only via link)</option>
+          </select>
+          <select id="story-thumb-select">
+            <option value="assets/thumb-code.svg">Code Thumbnail</option>
+            <option value="assets/thumb-quiet.svg">Minimalist Thumbnail</option>
+            <option value="assets/thumb-ai-terms.svg">AI Illustration</option>
+            <option value="assets/thumb-coffee.svg">Coffee Thumbnail</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/part3-stories.js"></script>
+</body>
+</html>

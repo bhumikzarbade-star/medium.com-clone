@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stats — Medium</title>
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/part4-stats.css" />
+</head>
+<body>
+  <!-- Part 4: Writer Stats & Audience Analytics -->
+  <div id="app-header"></div>
+
+  <div class="app-shell">
+    <div id="app-sidebar"></div>
+
+    <main class="main-workspace">
+      <section class="stats-container" id="stats-page-root">
+        <div id="pro-tools-banner-slot"></div>
+
+        <h1 class="page-title-xl" style="font-size:40px;margin:0 0 24px;letter-spacing:-0.025em;">Stats</h1>
+
+        <div class="tabs-bar" role="tablist">
+          <button type="button" class="tab-btn active" data-stats-tab="stories">Stories</button>
+          <button type="button" class="tab-btn" data-stats-tab="audience">Audience</button>
+        </div>
+
+        <div id="stats-tab-content"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/part4-stats.js"></script>
+</body>
+</html>
